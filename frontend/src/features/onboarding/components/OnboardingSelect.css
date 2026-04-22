@@ -1,0 +1,175 @@
+/* Custom Select for Onboarding */
+.onboarding-custom-select {
+  position: relative;
+  width: 100%;
+  z-index: 10;
+}
+
+.onboarding-custom-select.active {
+  z-index: 9999;
+}
+
+.onboarding-selected-option {
+  height: auto;
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid black;
+  color: #000000b3;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  line-height: 1.25;
+}
+
+/* Keep the outer select container full width, like phone box */
+.onboarding-custom-select {
+  position: relative;
+  width: 100%;
+  z-index: 10;
+}
+
+.onboarding-selected-option span {
+  line-height: 1.25;
+}
+
+/* phone-size select: gender/country/state/availability */
+.onboarding-custom-select.size-phone .onboarding-selected-option,
+.onboarding-custom-select.gender-select .onboarding-selected-option {
+  min-height: 42px !important;
+  padding: 0 12px !important;
+  border-radius: 6px;
+  height: auto !important;
+  display: flex;
+  align-items: center;
+}
+
+.onboarding-selected-option:hover {
+  background: #e5e7eb;
+}
+
+.onboarding-selected-option.open {
+  background: transparent;
+  border-color: transparent !important;
+  box-shadow: 0 0 15px #CEFF1B !important;
+}
+
+
+.onboarding-arrow {
+  font-size: 10px;
+  color: #6b7280;
+  transition: transform 0.2s ease;
+}
+
+.onboarding-selected-option.open .onboarding-arrow {
+  transform: rotate(180deg);
+}
+
+.onboarding-options-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+  background: #ffffff !important;
+  border: none;
+  border-radius: 0px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  z-index: 99999 !important;
+  max-height: 210px;
+  overflow-y: auto;
+}
+
+.onboarding-options-list li {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  color: #374151;
+  border-radius: 0px;
+  font-size: 14px;
+}
+
+.onboarding-options-list li:hover {
+  background: #CEFF1B;
+  color: #000;
+}
+
+.onboarding-options-list li.active {
+  background: #CEFF1B;
+  color: #000;
+  font-weight: 600;
+}
+
+/* Scrollbar for options list */
+.onboarding-options-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.onboarding-options-list::-webkit-scrollbar-thumb {
+  background: #CEFF1B;
+  border-radius: 10px;
+}
+
+.onboarding-options-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Role dropdown specific - show only 2 items */
+.role-dropdown-small {
+  max-height: 88px !important;
+}
+
+/* ===== DARK MODE STYLES ===== */
+.user-page.dark .onboarding-selected-option {
+  border-color: #fefefe !important;
+  color: #ffffff !important;
+}
+
+.user-page.dark .onboarding-selected-option:hover {
+  background: rgba(206, 255, 27, 0.15);
+}
+
+.user-page.dark .onboarding-selected-option.open {
+  background: transparent;
+  border-color: transparent !important;
+  box-shadow: 0 0 15px #CEFF1B !important;
+}
+
+.user-page.dark .onboarding-arrow {
+  color: #ffffff;
+}
+
+/* Explicit Overrides for Expiry Date Year Selector */
+.user-page.dark .onboarding-selected-option.expiry-year-dropdown {
+  color: #000 !important;
+  background: #CEFF1B !important;
+}
+
+.user-page.dark .expiry-year-dropdown .onboarding-arrow {
+  color: #000 !important;
+}
+
+.user-page.dark .onboarding-options-list {
+  background: #1a1a1a !important;
+  border: 1px solid #fefefe;
+}
+
+.user-page.dark .onboarding-options-list li {
+  color: #ffffff;
+}
+
+.user-page.dark .onboarding-options-list li:hover {
+  background: #CEFF1B;
+  color: #000;
+}
+
+.user-page.dark .onboarding-options-list li.active {
+  background: #CEFF1B;
+  color: #000;
+}
